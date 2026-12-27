@@ -1,0 +1,16 @@
+node_modules/
+out/
+out-cli/
+dist/
+coverage/
+tests/.bin/
+*.log
+__pycache__/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
